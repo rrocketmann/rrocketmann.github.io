@@ -182,6 +182,10 @@ a {
     background-color: #e6cc5c;
 }
 
+.project-box[data-name="Uchikomi"] .btn:hover {
+    background-color: #3e6fbe;
+}
+
 .btn:active {
     transform: scale(0.98);
 }
@@ -298,6 +302,19 @@ a {
 
 .project-box[data-name="De-bug-duck"] .btn {
     border-color: rgba(230, 204, 92, 0.7);
+}
+
+.project-box[data-name="Uchikomi"] {
+    background: rgba(198, 216, 242, 0.42);
+    border-color: rgba(62, 111, 190, 0.75);
+}
+
+.project-box[data-name="Uchikomi"] .box-top {
+    border-bottom-color: rgba(62, 111, 190, 0.55);
+}
+
+.project-box[data-name="Uchikomi"] .btn {
+    border-color: rgba(62, 111, 190, 0.7);
 }
 
 /* Screenshot */
