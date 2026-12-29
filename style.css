@@ -186,6 +186,10 @@ a {
     background-color: #3e6fbe;
 }
 
+.project-box[data-name="Ogive"] .btn:hover {
+    background-color: #c47030;
+}
+
 .btn:active {
     transform: scale(0.98);
 }
@@ -302,6 +306,19 @@ a {
 
 .project-box[data-name="De-bug-duck"] .btn {
     border-color: rgba(230, 204, 92, 0.7);
+}
+
+.project-box[data-name="Ogive"] {
+    background: rgba(244, 214, 176, 0.48);
+    border-color: rgba(196, 112, 48, 0.75);
+}
+
+.project-box[data-name="Ogive"] .box-top {
+    border-bottom-color: rgba(196, 112, 48, 0.55);
+}
+
+.project-box[data-name="Ogive"] .btn {
+    border-color: rgba(196, 112, 48, 0.7);
 }
 
 .project-box[data-name="Uchikomi"] {
